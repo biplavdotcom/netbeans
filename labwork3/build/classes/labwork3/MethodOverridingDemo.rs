@@ -1,0 +1,3 @@
+labwork3.Animal
+labwork3.Dog
+labwork3.MethodOverridingDemo

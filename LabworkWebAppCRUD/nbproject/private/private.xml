@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/Users/sundippahimlimbu/NetBeansProjects/LabworkWebAppCRUD/web/index.html</file>
+            <file>file:/Users/sundippahimlimbu/NetBeansProjects/LabworkWebAppCRUD/src/java/WebAppLabwork/Student.java</file>
+            <file>file:/Users/sundippahimlimbu/NetBeansProjects/LabworkWebAppCRUD/src/java/WebAppLabwork/DBUtil.java</file>
+            <file>file:/Users/sundippahimlimbu/NetBeansProjects/LabworkWebAppCRUD/src/java/WebAppLabwork/StudentDAO.java</file>
+            <file>file:/Users/sundippahimlimbu/NetBeansProjects/LabworkWebAppCRUD/src/java/WebAppLabwork/AddStudentServlet.java</file>
+            <file>file:/Users/sundippahimlimbu/NetBeansProjects/LabworkWebAppCRUD/src/java/WebAppLabwork/EditStudentServlet.java</file>
+            <file>file:/Users/sundippahimlimbu/NetBeansProjects/LabworkWebAppCRUD/src/java/WebAppLabwork/DeleteStudentServlet.java</file>
+            <file>file:/Users/sundippahimlimbu/NetBeansProjects/LabworkWebAppCRUD/web/add.html</file>
+            <file>file:/Users/sundippahimlimbu/NetBeansProjects/LabworkWebAppCRUD/web/list.html</file>
+            <file>file:/Users/sundippahimlimbu/NetBeansProjects/LabworkWebAppCRUD/web/update.html</file>
+            <file>file:/Users/sundippahimlimbu/NetBeansProjects/LabworkWebAppCRUD/web/delete.html</file>
+            <file>file:/Users/sundippahimlimbu/NetBeansProjects/LabworkWebAppCRUD/src/java/WebAppLabwork/ListStudentServlet.java</file>
+        </group>
+    </open-files>
+</project-private>

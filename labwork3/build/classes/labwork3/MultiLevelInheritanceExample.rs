@@ -1,0 +1,8 @@
+labwork3.Mammal
+labwork3.Mammal1
+labwork3.Animal1
+labwork3.Animal
+labwork3.Dog
+labwork3.MultiLevelInheritanceExample
+labwork3.Dog1
+labwork3.MultilevelInheritanceExample

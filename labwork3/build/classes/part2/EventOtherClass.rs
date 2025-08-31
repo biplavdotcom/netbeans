@@ -1,0 +1,2 @@
+part2.ExternalHandler
+part2.EventOtherClass
